@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vía Rápida</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_subtitle">Sistema de Venta de Pasajes</string>
+
+    <!-- Login -->
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="email">Correo electrónico</string>
+    <string name="password">Contraseña</string>
+    <string name="login_button">Ingresar</string>
+    <string name="no_account">¿No tienes cuenta?</string>
+    <string name="register_here">Regístrate aquí</string>
+
+    <!-- Register -->
+    <string name="register_title">Crear Cuenta</string>
+    <string name="full_name">Nombre completo</string>
+    <string name="register_button">Registrarse</string>
+    <string name="have_account">¿Ya tienes cuenta?</string>
+    <string name="login_here">Inicia sesión aquí</string>
+
+    <!-- Home -->
+    <string name="home_welcome">Bienvenido</string>
+    <string name="search_routes">Buscar Rutas</string>
+    <string name="my_tickets">Mis Tickets</string>
+    <string name="admin_panel">Panel Administrador</string>
+    <string name="logout">Cerrar Sesión</string>
+
+    <!-- Search -->
+    <string name="search_title">Buscar Rutas</string>
+    <string name="origin">Origen</string>
+    <string name="destination">Destino</string>
+    <string name="search_button">Buscar</string>
+    <string name="select_origin">Seleccione origen</string>
+    <string name="select_destination">Seleccione destino</string>
+    <string name="available_routes">Rutas Disponibles</string>
+    <string name="no_routes_found">No se encontraron rutas</string>
+    <string name="departure_time">Hora de salida</string>
+    <string name="price">Precio</string>
+    <string name="available_seats">Asientos disponibles</string>
+    <string name="select_route">Seleccionar</string>
+
+    <!-- Seat Selection -->
+    <string name="seat_selection_title">Seleccionar Asiento</string>
+    <string name="seat_legend_available">Disponible</string>
+    <string name="seat_legend_occupied">Ocupado</string>
+    <string name="seat_legend_selected">Seleccionado</string>
+    <string name="selected_seat">Asiento seleccionado:</string>
+    <string name="confirm_seat">Continuar con este asiento</string>
+    <string name="no_seat_selected">Por favor seleccione un asiento</string>
+
+    <!-- Purchase -->
+    <string name="purchase_title">Confirmar Compra</string>
+    <string name="route_details">Detalles de la Ruta</string>
+    <string name="passenger_info">Datos del Pasajero</string>
+    <string name="passenger_name">Nombre del pasajero</string>
+    <string name="passenger_dni">DNI del pasajero</string>
+    <string name="seat_number">Número de asiento</string>
+    <string name="total_price">Total a pagar</string>
+    <string name="confirm_purchase">Confirmar Compra</string>
+
+    <!-- Ticket Detail -->
+    <string name="ticket_detail_title">Detalle del Ticket</string>
+    <string name="ticket_code">Código de ticket</string>
+    <string name="qr_code">Código QR</string>
+    <string name="purchase_date">Fecha de compra</string>
+    <string name="status">Estado</string>
+    <string name="status_active">Activo</string>
+    <string name="status_used">Usado</string>
+    <string name="back_home">Volver al Inicio</string>
+
+    <!-- My Tickets -->
+    <string name="my_tickets_title">Mis Tickets</string>
+    <string name="no_tickets">No tienes tickets registrados</string>
+    <string name="view_details">Ver Detalles</string>
+
+    <!-- Admin -->
+    <string name="admin_title">Panel Administrador</string>
+    <string name="all_tickets">Todos los Tickets</string>
+    <string name="total_tickets_sold">Total de tickets vendidos</string>
+    <string name="change_status">Cambiar Estado</string>
+    <string name="confirm_status_change">¿Marcar este ticket como usado?</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+
+    <!-- Validation messages -->
+    <string name="error_empty_fields">Por favor complete todos los campos</string>
+    <string name="error_invalid_email">Correo electrónico inválido</string>
+    <string name="error_short_password">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="error_invalid_dni">El DNI debe tener 8 dígitos</string>
+    <string name="error_same_origin_destination">El origen y destino no pueden ser iguales</string>
+
+    <!-- Firebase messages -->
+    <string name="loading">Cargando...</string>
+    <string name="auth_success">Inicio de sesión exitoso</string>
+    <string name="register_success">Registro exitoso</string>
+    <string name="purchase_success">Compra realizada con éxito</string>
+    <string name="error_auth_failed">Error de autenticación</string>
+    <string name="error_network">Error de conexión. Verifique su internet</string>
+    <string name="status_updated">Estado actualizado correctamente</string>
+
+    <!-- Common -->
+    <string name="cancel">Cancelar</string>
+    <string name="accept">Aceptar</string>
+    <string name="currency_symbol">S/.</string>
+</resources>

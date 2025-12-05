@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permisos necesarios -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ViaRapida"
+        tools:targetApi="31">
+
+        <!-- Splash Activity como pantalla de inicio -->
+        <activity
+            android:name=".activities.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.ViaRapida.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Login Activity -->
+        <activity
+            android:name=".activities.LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Register Activity -->
+        <activity
+            android:name=".activities.RegisterActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Home Activity -->
+        <activity
+            android:name=".activities.HomeActivity"
+            android:exported="false" />
+
+        <!-- Search Activity -->
+        <activity
+            android:name=".activities.SearchActivity"
+            android:exported="false" />
+
+        <!-- Seat Selection Activity -->
+        <activity
+            android:name=".activities.SeatSelectionActivity"
+            android:exported="false" />
+
+        <!-- Purchase Activity -->
+        <activity
+            android:name=".activities.PurchaseActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Ticket Detail Activity -->
+        <activity
+            android:name=".activities.TicketDetailActivity"
+            android:exported="false" />
+
+        <!-- My Tickets Activity -->
+        <activity
+            android:name=".activities.MyTicketsActivity"
+            android:exported="false" />
+
+        <!-- Admin Activity -->
+        <activity
+            android:name=".activities.AdminActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>
